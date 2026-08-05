@@ -37,7 +37,7 @@ Spotify-Clone/
 
 ## 🔗 Live Demo
 
-> Add your GitHub Pages or Vercel deployment link here.
+https://ankita0240.github.io/Spotify-Clone/
 
 ## 📚 Learning Outcomes
 
