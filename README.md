@@ -31,7 +31,9 @@ Spotify-Clone/
 
 ## 📸 Preview
 
-> Add screenshots of your project here.
+<img width="1919" height="960" alt="Screenshot 2026-08-05 120455" src="https://github.com/user-attachments/assets/8998017b-d64e-4c8b-bcd5-1044a4ef722e" />
+<img width="1918" height="959" alt="Screenshot 2026-08-05 120543" src="https://github.com/user-attachments/assets/216fe685-1934-4d5a-9788-4c436e2199dd" />
+
 
 ## 🔗 Live Demo
 
